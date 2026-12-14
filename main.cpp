@@ -12,8 +12,12 @@ double zbrit(double a, double b) {
 
 
 // ===== ANETARI 3: shumezim dhe pjesetim =====
-
-
+double shumezo(double a, double b) {
+    return a * b;
+}
+double pjesto(double a, double b) {
+    return a / b;
+}
 
 
 
