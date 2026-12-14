@@ -5,7 +5,9 @@ using namespace std;
 double mbledh(double a, double b) {
     return a + b;
 }
-
+double zbrit(double a, double b) {
+    return a - b;
+}
 
 
 
