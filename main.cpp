@@ -2,8 +2,12 @@
 using namespace std;
 
 // ===== ANETARI 2: mbledhje dhe zbritje =====
-
-
+double mbledh(double a, double b) {
+    return a + b;
+}
+double zbrit(double a, double b) {
+    return a - b;
+}
 
 
 
